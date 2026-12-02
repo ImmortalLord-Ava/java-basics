@@ -7,7 +7,7 @@ public class EmployeeTest {
         for (int i = 0; i < yee.length; i++) {
             sum = sum + yee[i].salary();
         }
-        return sum;
+        System.out.println("总工资 = " + sum);
 
     }
 }
