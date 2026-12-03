@@ -8,6 +8,11 @@ public class EmployeeTest {
             sum = sum + yee[i].salary();
         }
         System.out.println("总工资 = " + sum);
-
+        for (int j = 0; j < yee.length; j++) {
+            if(yee[j] instanceof Manager){
+                System.out.println(((Manager) yee[j]).getDept());
+            }
+        }
     }
+
 }
