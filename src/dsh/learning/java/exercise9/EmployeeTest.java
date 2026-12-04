@@ -10,8 +10,8 @@ public class EmployeeTest {
         System.out.println("总工资 = " + sum);
         for (int j = 0; j < yee.length; j++) {
             if(yee[j] instanceof Manager){
-                System.out.println(((Manager) yee[j]).getDept());
-            }
+                System.out.println(((Manager) yee[j]).getDept());//提问；既然已经验证是manager了那为什么还要加括号
+            }//解答；
         }
     }
 
