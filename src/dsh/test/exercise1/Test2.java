@@ -3,7 +3,15 @@ package dsh.test.exercise1;
 public class Test2 {
 
     class Account {
-        private static int count;/*
+        private static int count;/*一、① 到 ⑩ 逐行结果（先写下来，再运行）
+
+                                   二、⑪ ⑫ 各是什么结果（正常，或崩溃；崩溃的话说明是什么异常）
+
+                                   三、追问 A：x 和 y 的 balance 都是 10，⑤ 为什么返回 false？
+
+                                   四、追问 B：把 equals 最后一行改成 return this.getBalance() == other.getBalance();，⑤ 变成什么？最后一行的「对照组」就是答案，别先看。
+
+                                   五、追问 C：Account() 里写 this(0.0)，如果改成 super(0.0) 会怎样？为什么？*/
         private int id;
         private double balance;
 
