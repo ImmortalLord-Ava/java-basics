@@ -8,4 +8,9 @@ public class PhoneCharger extends Device{
     public double fee() {
         return kwh * 0.8;
     }
+
+    @Override
+    public String baseInfo() {
+        System.out.println("[编号]:" + getId() + "度数:" + kwh);
+    }
 }
