@@ -9,8 +9,13 @@ public abstract class Device implements Chargeable{
            this.id = id;
            count++;
     }
+
+    public String getId() {
+        return id;
+    }
+
     public String baseInfo(){
-       return "[编号] 度数:" + kwh;
+       return "度数:" + kwh;
     }
     abstract public double fee();
     static int count(){
