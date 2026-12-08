@@ -5,10 +5,6 @@ import dsh.learning.java.exercise8.B;
 public class Billing {
     private Billing(){
     }
-    private static Billing B = new Billing();//静态方法里面只能调静态结构。
-    public static Billing getB(){
-        return dsh.learning.java.exercise11.B;
-    }//我自己复习了一下饿汉式。
     static double sum(Chargeable[] list){
         list[0]= new PhoneCharger();
         list[1] = new CarCharger();
@@ -32,5 +28,6 @@ public class Billing {
                 System.out.print("    基础:" + list[i].fee());
                 System.out.print("    合计:" + list[i].totalFee());
     }
-            System.out.println("总计:" + );
-}
+            System.out.println("总计:" + Billing.sum(list));
+            System.out.println("设备数：" + Device.count());
+}}
