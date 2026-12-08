@@ -10,15 +10,20 @@ public class Billing {
         return dsh.learning.java.exercise11.B;
     }//我自己复习了一下饿汉式。
     static double sum(Chargeable[] list){
-        PhoneCharger phone = new PhoneCharger();
-        CarCharger car = new CarCharger();
-        ShopMachine shop = new ShopMachine();
+        list[0]= new PhoneCharger("P01",);
+        list[1] = new CarCharger();
+        list[2] = new ShopMachine();
         public double totalfee(){
-            double sum = phone.fee() + car.fee() + shop.fee();
-            return sum;
+            double total = 0;
+            for (int i = 0; i < list.length; i++) {
+                total = list[i].fee() + total;
+            }
+            return total;
         }
         static void print(Chargeable[] list){
-
+            for (int i = 0; i < list.length; i++) {
+                System.out.println("");
+            }
         }
 
     }
