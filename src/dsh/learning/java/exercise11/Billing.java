@@ -9,5 +9,17 @@ public class Billing {
     public static Billing getB(){
         return dsh.learning.java.exercise11.B;
     }//我自己复习了一下饿汉式。
-    
+    static double sum(Chargeable[] list){
+        PhoneCharger phone = new PhoneCharger();
+        CarCharger car = new CarCharger();
+        ShopMachine shop = new ShopMachine();
+        public double totalfee(){
+            double sum = phone.fee() + car.fee() + shop.fee();
+            return sum;
+        }
+        static void print(Chargeable[] list){
+
+        }
+
+    }
 }
